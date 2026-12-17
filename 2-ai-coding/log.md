@@ -1,7 +1,7 @@
-| Player Name | Team Name | Format |
+|  Name | Company Name | Payment |
 | :--- | :--- | :--- |
-| Aarav Sharma | Falcons | 	T20 |
-| Vihaan Patel | Falcons | 	T20 |
-| Ishaan Reddy | Falcons | 	T20 |
-| Arjun Kumar | Falcons | 	T20 |
-| Dev Mehta | Falcons | 	T20 |
+| Daniel Carter | NovaTech Solutions | 	$1,250.00 |
+| Emily Wilson | BluePeak Technologies | 	₹95,000 |
+| Michael Anderson | Vertex Creative Labs | 	$2,400.00 |
+| Sophia Martinez | CloudBridge Logistics | 	₹58,500 |
+| James Mitchell | QuantumBuild Infrastructure | 	₹3,10,000 |
