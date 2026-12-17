@@ -1,15 +1,21 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Rohith Varma
 **Course:** T.I.M.E. Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am Rohith Varma, a Computer Science student with a strong interest in software development and emerging technologies. I enjoy working on practical projects, exploring new tools, and applying my knowledge to solve real-world problems. I am always willing to learn and improve my technical skills.
 
 ## Skills I learned
-- 
-- 
+- Python Programming
+- Streamlit Application Development
+- Generative AI and Prompt Engineering
+- Groq API Integration
+- PDF and DOCX File Processing
+- Python Virtual Environment Management
+- AI-based Data Extraction
+- Git and GitHub
 
 ## My work
 | Day | Folder | What is inside |
