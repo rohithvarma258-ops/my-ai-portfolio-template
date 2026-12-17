@@ -4,8 +4,8 @@
 
 ## Weak prompt (before)
 ```
-Analyse the cricket player statistics CSV file and answer questions about players. Find the best players, compare two players, and generate match previews between two teams. Give accurate statistics and useful insights.```
-
+Analyse the cricket player stats CSV file. Find the best
+players, compare two players, identify the best team, and generate match predictions. Give statistics and interesting insights in simple language.
 ## Improved prompt (after)
 ```
 ROLE:
