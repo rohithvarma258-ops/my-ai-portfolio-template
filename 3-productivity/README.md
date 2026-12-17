@@ -10,7 +10,7 @@ Please find my contact details below:
 
 **Name:** Rohith Varma  
 **Email:** rohithvarma258@gmail.com  
-**Phone:** +91 8257494933  
+**Phone:** +91 9182574933
 **LinkedIn:** Rohithvarma29  
 **GitHub:** rohithvarma258-ops!
 
