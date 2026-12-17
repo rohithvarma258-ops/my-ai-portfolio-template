@@ -6,6 +6,7 @@
 ```
 Analyse the cricket player stats CSV file. Find the best
 players, compare two players, identify the best team, and generate match predictions. Give statistics and interesting insights in simple language.
+
 ## Improved prompt (after)
 ```
 ROLE:
